@@ -34,6 +34,6 @@
   "dependencies": {
     "@web3-onboard/common": "^2.2.3",
     "rxjs": "^7.5.2",
-    "joi": "^17.6.1"
+    "joi": "^17.13.9"
   }
 }

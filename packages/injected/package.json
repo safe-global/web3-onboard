@@ -63,7 +63,7 @@
   },
   "dependencies": {
     "@web3-onboard/common": "^2.2.3",
-    "joi": "^17.6.1",
+    "joi": "^17.13.9",
     "lodash.uniqby": "^4.7.0"
   }
 }

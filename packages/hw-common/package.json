@@ -83,7 +83,7 @@
     "@ethereumjs/common": "2.6.2",
     "@web3-onboard/common": "^2.2.3",
     "ethers": "5.5.4",
-    "joi": "^17.6.1",
+    "joi": "^17.13.9",
     "rxjs": "^7.5.2"
   }
 }
